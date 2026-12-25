@@ -15,7 +15,7 @@ Team: Arij Ben Aicha, Emna Nait Ibourk, Helmi Mejri, Hiba Souissi.
 | `data_raw/` | Original source CSV files: `ALL_DATA.csv` (daily prices), `sotcks_list.csv` (stock list), `stocks_market_cap.csv` (market cap), `tunisia.csv` (market and sector metadata) |
 | `dw_design/` | Star schema diagram and document, data dictionary, measure definitions, SQL scripts (`Stocks_DWH_Create_FINAL .sql` creates the database and tables, `profiling_raw_data_script .sql` profiles staged data, `Validate_Stocks_DWH.sql` checks the loaded warehouse) |
 | `etl/` | SSIS solution `Stocks_DWH_ETL/`, database backup `Stocks_DWH.bak`, ETL report |
-| `dashboard/` | Power BI file `BVMT.pbix`, PDF preview `Dashboard_Reference_Preview.pdf`, DAX measures list `DAX_Measures.pdf` |
+| `dashboard/` | Power BI file `BVMT.pbix`, Video Preview (see Dashboard preview below), DAX measures list `DAX_Measures.pdf` |
 | `report/` | Use case proposal and insights report |
 | `presentation/` | Final presentation slides |
 
@@ -33,6 +33,9 @@ Key facts after the load:
 
 - 187,987 price rows staged, 185,865 rows loaded into `Fact_TradingDaily`, 27 rows rejected.
 - 88 companies, 15 sectors (14 sectors plus Unknown), 4,748 dates (2010-01-01 to 2022-12-31).
+
+## Dashboard preview
+[▶ Watch the dashboard preview](https://drive.google.com/file/d/1uv4Eh6pNl96zpKTVNn2hfzWX0P5kwoM6/view?usp=sharing)
 
 ## Key insights
 
